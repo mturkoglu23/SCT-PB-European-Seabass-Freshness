@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this software or dataset, please cite the accompanying manuscript."
+title: "SCT-PB for European seabass freshness assessment"
+type: software
+authors:
+  - family-names: "İşgüzar"
+    given-names: "Seda"
+    orcid: "https://orcid.org/0000-0002-1103-8384"
+  - family-names: "Dürrani"
+    given-names: "Ömerhan"
+    orcid: "https://orcid.org/0000-0003-1775-8662"
+  - family-names: "Polat"
+    given-names: "Onur"
+  - family-names: "Gürel İnanlı"
+    given-names: "Ayşe"
+    orcid: "https://orcid.org/0000-0002-2592-6438"
+  - family-names: "Ateşşahin"
+    given-names: "Tuncay"
+    orcid: "https://orcid.org/0000-0001-9168-5444"
+  - family-names: "Türkoğlu"
+    given-names: "Muammer"
+    orcid: "https://orcid.org/0000-0002-2377-4979"
+repository-code: "https://github.com/mturkoglu23/SCT-PB-European-Seabass-Freshness"
+keywords:
+  - fish freshness
+  - European seabass
+  - deep learning
+  - decision-level fusion
+  - SCT-PB
+

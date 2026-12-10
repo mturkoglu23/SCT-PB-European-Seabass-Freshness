@@ -1,0 +1,25 @@
+dataset: E:/New Freshh Dataset/levrek/new_four_class_dataset
+results: results
+cache: cache
+seed: 42
+folds: 5
+inner_folds: 5
+models: [resnet18, resnet50, resnet101, mobilenet_v2, mobilenet_v3_large, efficientnet_b0, efficientnet_b3, densenet121, convnext_tiny, vgg16]
+epochs: 100
+batch_size: 16
+learning_rate: 0.0001
+weight_decay: 0.01
+patience: 12
+head_epochs: 2
+input_size: 224
+workers: 0
+amp: true
+class_weights: true
+horizontal_flip: false
+rotation: 4
+translate: 0.02
+color_jitter: 0.02
+near_duplicate_distance: 4
+group_near_duplicates: true
+group_csv: null
+bootstrap_repeats: 2000
